@@ -1,0 +1,2 @@
+Baseline trained for 20 epochs. Best validation loss occurred at epoch 19. Final train minus validation accuracy was +0.3%. The final accuracies show no clear evidence of severe underfitting or overfitting by this simple check.
+Optimized trained for 13 epochs. Best validation loss occurred at epoch 9. Final train minus validation accuracy was +0.0%. The final accuracies show no clear evidence of severe underfitting or overfitting by this simple check.

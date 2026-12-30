@@ -1,0 +1,11 @@
+tensorflow==2.18.1
+numpy>=1.26,<2.1
+pandas>=2.1,<4
+matplotlib>=3.8,<4
+seaborn>=0.13,<0.14
+opencv-python-headless>=4.9,<6
+scikit-learn>=1.4,<2
+streamlit==1.57.0
+pillow>=10
+jupyterlab>=4,<5
+

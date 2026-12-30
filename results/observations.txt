@@ -1,0 +1,5 @@
+The cleaned set contains 13,779 uninfected and 13,779 parasitized cells.
+These labelled training examples show one crop from each class. Stain intensity alone is insufficient to assign a label.
+Widths range from 46 to 394 pixels. Heights range from 40 to 385.
+Resizing gives every crop the same shape. Scaling to [0, 1] preserves displayed colours.
+Random views change orientation, position and scale while retaining the original cell label.

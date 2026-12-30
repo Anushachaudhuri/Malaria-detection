@@ -1,0 +1,11 @@
+.venv/
+.uv-cache/
+__pycache__/
+data/
+cell_images.zip
+*.part
+patientid_cellmapping_*.csv
+results/*_pixels.npy
+.ipynb_checkpoints/
+*.log
+
